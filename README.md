@@ -17,18 +17,20 @@ www.kaggle.com/)](https://www.kaggle.com/)
 
 ---
 
+<!-- render:summary -->
 ## 👨‍💼 Professional Summary
 
-**Data Science Lead at SILQ Finance in Dubai** with **7+ years** of experience taking ML and GenAI from prototype to production across **FinTech, food tech (F&B), e-commerce and ride-hailing** (SILQ Finance · Kitopi · PayU Finance · OLA). IIT Delhi.
+I'm a **Data Science Lead at SILQ Finance in Dubai** with **7+ years** of experience taking machine learning and generative AI from prototype to production across FinTech, food tech (F&B), e-commerce and ride-hailing, at SILQ Finance, Kitopi, PayU Finance and OLA. I'm the technical lead for ML and analytics, guiding 2–3 data team members while staying hands-on. IIT Delhi graduate.
 
 ### 🎯 What I've built in production
-- 📈 **Campaign recommendation engine** for 500+ delivery brands: **$4M+ monthly revenue**, 30%+ YoY ROI growth
-- 🍳 **Demand forecasting** for 90+ kitchens: **$200K/month** less food waste, $350K/month fewer stock-outs
-- 💬 **Text-to-SQL (RAG)** on Snowflake: **40% fewer** ad-hoc data requests
-- 🤖 **Multi-agent conversational recommender** (GenAI) for dine-in, discovery and loyalty
-- 💳 **BNPL credit risk & collections models** covering **30M+ users** (XGBoost, 0.83 AUC)
-- 🚕 **Dynamic pricing** (+4% conversion, +6% revenue) and **OCR onboarding automation** ($2M/yr saved)
-- 🏦 **Now:** analytics & risk modeling for a **SAR 450M+** B2B lending portfolio
+- 📈 **Campaign recommendation engine** for 500+ Deliveroo brands: **$4M+ monthly revenue**, 30%+ YoY ROI growth
+- 🍳 **Demand forecasting** for 90+ UAE kitchens: **$200K/month** less waste, $350K/month fewer stock-out losses
+- 💬 **Text-to-SQL (RAG)** assistant on Snowflake: **40% fewer** ad-hoc data requests
+- 🤖 **Multi-agent conversational recommender** (GenAI) for dine-in bookings, restaurant discovery and loyalty
+- 💳 **BNPL credit risk models** whitelisting **30M+ users**, and a collections model (XGBoost, 0.83 AUC) saving $120K+/yr
+- 🚕 **Dynamic pricing** (+4% conversion, +6% revenue in 7 cities) and **OCR onboarding automation** ($2M/yr saved)
+- 🏦 **Now:** analytics and risk modeling for a **SAR 450M+** B2B lending portfolio across 300+ SMEs
+<!-- /render:summary -->
 
 ---
 
