@@ -1,4 +1,4 @@
-# 🚀 Lalit Swami - GitHub
+# 🚀 Lalit Swami: Data Science Lead (ML & GenAI), Dubai
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7D4698?style=for-the-badge&logo=Tor-Browser&logoColor=white)](https://swamilalit.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalit-swami/)
@@ -19,14 +19,16 @@ www.kaggle.com/)](https://www.kaggle.com/)
 
 ## 👨‍💼 Professional Summary
 
-**Lead Data Scientist** with **6+ years of experience** delivering high-impact business solutions across **F&B, FinTech, and RideTech industries**. Proven track record of building and deploying **production-ready ML models** that drive measurable business outcomes.
+**Data Science Lead at SILQ Finance in Dubai** with **7+ years** of experience taking ML and GenAI from prototype to production across **FinTech, food tech (F&B), e-commerce and ride-hailing** (SILQ Finance · Kitopi · PayU Finance · OLA). IIT Delhi.
 
-<!-- ### 🎯 Key Achievements
-- **Led data science initiatives** at **PayU** and **OLA**, deploying multiple ML models to production
-- **Built end-to-end ML pipelines** from data preparation to production deployment
-- **Spearheaded MLOps automation** improving system reliability and deployment speed by 40%
-- **Developed AI solutions leveraging LLMs** unlocking business value across diverse domains
-- **Graduated from IIT Delhi (2019)** with strong foundation in data science and machine learning -->
+### 🎯 What I've built in production
+- 📈 **Campaign recommendation engine** for 500+ delivery brands: **$4M+ monthly revenue**, 30%+ YoY ROI growth
+- 🍳 **Demand forecasting** for 90+ kitchens: **$200K/month** less food waste, $350K/month fewer stock-outs
+- 💬 **Text-to-SQL (RAG)** on Snowflake: **40% fewer** ad-hoc data requests
+- 🤖 **Multi-agent conversational recommender** (GenAI) for dine-in, discovery and loyalty
+- 💳 **BNPL credit risk & collections models** covering **30M+ users** (XGBoost, 0.83 AUC)
+- 🚕 **Dynamic pricing** (+4% conversion, +6% revenue) and **OCR onboarding automation** ($2M/yr saved)
+- 🏦 **Now:** analytics & risk modeling for a **SAR 450M+** B2B lending portfolio
 
 ---
 
@@ -38,7 +40,7 @@ www.kaggle.com/)](https://www.kaggle.com/)
 - **Computer Vision:** Image Classification, Object Detection, Gesture Recognition
 - **ML Libraries:** scikit-learn, PyCaret, MLflow, XGBoost, LightGBM, TensorFlow, PyTorch
 - **MLOps:** Model Deployment, Monitoring, A/B Testing, CI/CD Pipelines
-- **Generative AI:** LLMs, RAG, Prompt Engineering, GPT Integration
+- **Generative AI:** LLMs, RAG, Text-to-SQL, AI Agents & Multi-Agent Systems (LangGraph, LangChain, LlamaIndex), Fine-tuning (LoRA/QLoRA), Prompt Engineering
 
 ### **Programming & Big Data**
 - **Languages:** Python, R, SQL, Shell Scripting
@@ -188,7 +190,7 @@ I'm always open to discussing **exciting opportunities**, **collaborations**, or
 
 **Let's connect and explore how we can create value together!**
 
-- **📧 Email:** lalit.swami@alumni.iitd.ac.in | lalit.swami@alumni.iitd.ac.in
+- **📧 Email:** lalit.swami@alumni.iitd.ac.in
 - **💼 LinkedIn:** [Lalit Swami](https://www.linkedin.com/in/lalit-swami/)
 - **🌐 Portfolio:** [swamilalit.github.io](https://swamilalit.github.io/)
 
