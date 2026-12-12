@@ -60,55 +60,43 @@ I'm a **Data Science Lead at SILQ Finance in Dubai** with **7+ years** of experi
 ### GitHub Projects
 ---
 
-### **Predictive Modeling**
-
-<div>
-  <img align="left" width="150" height="200" src="images/machinelearning.jpeg" />
-  <div style="margin-left:170px">
-  
-  **[AcademicScorePredictor](https://github.com/swamilalit/AcademicScorePredictor)**  
-  <p>A machine learning pipeline designed to predict student scores, leveraging hyperparameter tuning and deployment to provide insights that help educators and students enhance academic performance.</p>
-
-  **[TravelReviewSentiment](https://github.com/swamilalit/TravelReviewSentiment)**  
-  <p>An end-to-end machine learning solution for classifying TripAdvisor reviews into positive or negative sentiments. Built with PyTorch and powered by DistilBERT.</p>
-  </div>
-</div>
-<br clear="left"/>
-
-<!--
-### **Segmentation**
-
-<div>
-  <img align="left" width="150" height="150" src="images/segmentation.jpeg" />
-  <div style="margin-left:170px">
-  
-  **[Title](https://github.com/swamilalit/swamilalit)**
-  <p> A short description about the project. </p>
-  </div>
-</div>
-<br clear="left"/>
--->
-
-### **Recommendation Engine**
-
-<div>
-  <img align="left" width="150" height="150" src="images/recomm.jpeg" />
-  <div style="margin-left:170px">
-  
-  **[TopBitesDiscoverer](https://github.com/swamilalit/TopBitesDiscoverer)**  
-  <p>A web application designed to help users find the best food options. It uses advanced filtering to recommend top-rated dishes based on reviews, wishlists, and pricing per pax.</p>
-  </div>
-</div>
-<br clear="left"/>
+Each repo is built end to end: a business question, public data, a measured baseline, then tests, CI, Docker and documented limitations. Every number below is reproducible from the repo.
 
 ### **Large Language Models (LLMs)**
 
 <div>
   <img align="left" width="150" height="150" src="images/llm.jpeg" />
   <div style="margin-left:170px">
-  
-  **[RAGforRecruiter](https://github.com/swamilalit/RAGforRecruiter)**  
-  <p>A Retrieval-Augmented Generation app that enables HRs to chat with applicants' resumes. Enhance your recruitment process with AI-driven insights and seamless resume analysis.</p>
+
+  **[RAGforRecruiter](https://github.com/swamilalit/RAGforRecruiter)**
+  <p>Chat with a pile of resumes and get answers that cite the exact resume lines they came from. Hybrid retrieval (BM25 + embeddings, fused with RRF) reaches <b>nDCG@10 0.912</b> on 64 labelled questions, ahead of keyword-only (0.883) and embedding-only (0.871) search; on paraphrased questions it lifts nDCG from 0.50 to 0.67. Claude · sentence-transformers · Streamlit · Docker</p>
+  </div>
+</div>
+<br clear="left"/>
+
+### **Predictive Modeling & MLOps**
+
+<div>
+  <img align="left" width="150" height="200" src="images/machinelearning.jpeg" />
+  <div style="margin-left:170px">
+
+  **[AcademicScorePredictor](https://github.com/swamilalit/AcademicScorePredictor)**
+  <p>Early-warning system that flags students likely to fail, and says why. With first-term grades it catches <b>89% of failing students</b> while flagging a third of the class, with SHAP reasons on every prediction and a fairness audit by group. XGBoost/LightGBM + Optuna · MLflow model registry · Airflow retraining · FastAPI · Docker · Kubernetes</p>
+
+  **[TravelReviewSentiment](https://github.com/swamilalit/TravelReviewSentiment)**
+  <p>Flags negative hotel reviews so complaints are read first. Fine-tuned DistilBERT vs a TF-IDF baseline on 18k TripAdvisor reviews: <b>96.1% vs 96.3% accuracy</b>, so the README weighs DistilBERT's extra complaints caught against its ~85× inference cost. PyTorch · MLflow · FastAPI · Docker · Kubernetes · drift monitoring (PSI)</p>
+  </div>
+</div>
+<br clear="left"/>
+
+### **Recommendation Engine**
+
+<div>
+  <img align="left" width="150" height="150" src="images/recomm.jpeg" />
+  <div style="margin-left:170px">
+
+  **[TopBitesDiscoverer](https://github.com/swamilalit/TopBitesDiscoverer)**
+  <p>Where to eat and what to order, from 333k Google reviews of 2,753 places in Washington DC. Personalised picks (EASE) find the next place a person liked <b>2.4× as often as popularity</b>; a Bayesian top-rated ranking written in SQL, plus the dishes reviewers praise at each place. SQL · SciPy · FastAPI · Streamlit · Docker</p>
   </div>
 </div>
 <br clear="left"/>
@@ -116,49 +104,26 @@ I'm a **Data Science Lead at SILQ Finance in Dubai** with **7+ years** of experi
 ### **Computer Vision**
 
 <div>
-  <img align="left" width="150" height="150" src="images/cv.jpeg" />
-  <div style="margin-left:170px">
-  
-  **[Hand2CursorTech](https://github.com/swamilalit/Hand2CursorTech)**  
-  <p>A vision-based system for controlling your computer cursor using hand gestures. Leveraging Python, OpenCV, Mediapipe, and PyAutoGUI for real-time gesture recognition and cursor navigation. </p>
-  </div>
-</div>
-<br clear="left"/>
-
-### **Deep Learning**
-
-<div>
   <img align="left" width="150" height="150" src="images/deeplearning.jpeg" />
   <div style="margin-left:170px">
-  
-  **[PastaIQ-TypeDetection](https://github.com/swamilalit/PastaIQ-TypeDetection)**  
-  <p>An advanced image classification model that identifies distinct types of pasta from the provided images.</p>
+
+  **[PastaIQ-TypeDetection](https://github.com/swamilalit/PastaIQ-TypeDetection)**
+  <p>Identifies 20 pasta types from a photo: ResNet34 with <b>85.6% top-1 and 97.3% top-3</b> accuracy. Converted to ONNX with identical predictions on all 727 held-out images, served on CPU at 33 ms per image. fastai · ONNX Runtime · Gradio · Docker</p>
+
+  **[Hand2CursorTech](https://github.com/swamilalit/Hand2CursorTech)**
+  <p>Controls the mouse with hand gestures from a webcam. A One Euro filter cuts cursor shake by <b>61% with 7 px of lag</b> (a moving average lags 200 px), and clicks fire once per gesture. MediaPipe Tasks · OpenCV · tested without a camera</p>
   </div>
 </div>
 <br clear="left"/>
-
-<!--
-### **Web Scraping**
-
-<div>
-  <img align="left" width="150" height="150" src="images/webscraping.png" />
-  <div style="margin-left:170px">
-  
-  **[Title](https://github.com/swamilalit/swamilalit)**
-  <p> A short description about the project. </p>
-  </div>
-</div>
-<br clear="left"/>
--->
 
 ### **Speech Recognition**
 
 <div>
   <img align="left" width="150" height="150" src="images/speechrecognition.jpg" />
   <div style="margin-left:170px">
-  
-  **[Speech2Math](https://github.com/swamilalit/Speech2Math)**  
-  <p>Convert spoken mathematical expressions into symbolic equations effortlessly. This Python-based tool supports various operations like integrals and derivatives, with an intuitive Streamlit interface for easy interaction.</p>
+
+  **[Speech2Math](https://github.com/swamilalit/Speech2Math)**
+  <p>Say an equation, get the symbols: "x square plus y square equal to z" becomes x² + y² = z. Handles powers, nPr, nCr and integral limits; fixing misheard letters took a 32-phrase test from <b>27 to 29 correct</b> via microphone. SpeechRecognition · Streamlit · Docker</p>
   </div>
 </div>
 <br clear="left"/>
@@ -168,9 +133,9 @@ I'm a **Data Science Lead at SILQ Finance in Dubai** with **7+ years** of experi
 <div>
   <img align="left" width="150" height="150" src="images/predictive_modeling_image.png" />
   <div style="margin-left:170px">
-  
-  **[PathFinderRL](https://github.com/swamilalit/PathfinderRL)**  
-  <p>A Reinforcement Learning project that navigates a 4x4 grid world using SARSA and Q-Learning algorithms, optimizing rewards while avoiding obstacles.</p>
+
+  **[PathfinderRL](https://github.com/swamilalit/PathfinderRL)**
+  <p>SARSA vs Q-learning scored against the exact optimum from value iteration. Found and fixed a reward-hacking bug where the best strategy was to never finish; Q-learning then reaches the optimum on <b>20 of 20 seeds</b>. NumPy · value iteration · tests</p>
   </div>
 </div>
 <br clear="left"/>
